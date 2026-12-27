@@ -70,7 +70,9 @@ li {
 }
 li a { font-weight: 600; overflow-wrap: anywhere; justify-self: start; }
 
-footer { display: flex; flex-wrap: wrap; gap: .5rem 1.75rem; padding-block: 4rem 3rem; }
+footer { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1.75rem; padding-block: 4rem 3rem; }
+
+footer img { display: block; }
 
 @media (max-width: 48rem) {
   .feature, li { grid-template-columns: 1fr; }
